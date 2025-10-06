@@ -8,6 +8,7 @@ import { validationCheck } from "../../middleware/validaitonCheck";
 const router = Router();
 
 router.get("/all-users", userController.getUsers);
+
 router.post(
   "/create-user",
   validationCheck(createUserValidation),
